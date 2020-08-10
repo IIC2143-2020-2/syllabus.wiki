@@ -1,4 +1,4 @@
-Si tienes problemas con Rails en Windows, te recomendamos ocupar una máquina virtual de Ubuntu. Para eso te dejamos una pequeña guía de instalación.
+Si tienes problemas con Rails en Windows y no quieres usar [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10), te recomendamos ocupar una máquina virtual de Ubuntu. Para eso te dejamos una pequeña guía de instalación.
 
 ## VirtualBox
 
